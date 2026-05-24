@@ -1,1 +1,15 @@
-# Final-Project-I
+# Samsung Auto Trader (Mock API)
+
+A simple, polling-based Python automated trading script for Samsung Electronics (005930) using the Korea Investment & Securities (KIS) Open API in a mock trading environment.
+
+## Features
+- **Strict Rate Limiting:** Designed to poll conservatively (every 15s) and enforce delays between HTTP requests to avoid KIS API bans.
+- **Token Caching:** Automatically caches OAuth tokens locally to ensure same-day reuse.
+- **Verification by Holdings:** Verifies order execution by actively comparing account balance and stock holdings before and after orders.
+- **Safe Bounds:** Strictly trades between 09:10 AM and 03:30 PM.
+
+## Setup Instructions
+
+1. **Install Dependencies:**
+   ```bash
+   pip install -r requirements.txt
