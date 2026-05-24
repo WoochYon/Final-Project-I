@@ -1,0 +1,6 @@
+- name: Run Trading Script
+  env:
+    GH_APPKEY: ${{ secrets.GH_APPKEY }}
+    GH_APPSECRET: ${{ secrets.GH_APPSECRET }}
+    GH_ACCOUNT: ${{ secrets.GH_ACCOUNT }}
+  run: python main.py
