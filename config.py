@@ -17,7 +17,7 @@ BASE_URL = "https://openapivts.koreainvestment.com:29443"
 # --- Trading Parameters ---
 SYMBOL = "005930"  # Samsung Electronics
 ORDER_QTY = 1      # Quantity to buy/sell per cycle
-ORDER_PRICE_SPREAD = 2000  # Spread for buy/sell orders (KRW)
+ORDER_PRICE_SPREAD = 500 #2000  # Spread for buy/sell orders (KRW)
 POLL_INTERVAL_SEC = 15     # Conservative polling interval to avoid rate limits
 
 # --- Endpoints & TR_IDs (Mock Trading) ---
@@ -28,6 +28,9 @@ EP_BALANCE = "/uapi/domestic-stock/v1/trading/inquire-balance"
 EP_ORDER = "/uapi/domestic-stock/v1/trading/order-cash"
 
 TR_ID_PRICE = "FHKST01010100"
-TR_ID_BALANCE = "VTQA8981R"   # Mock balance inquiry
+TR_ID_BALANCE = "VTTC8434R"   # Mock balance inquiry
 TR_ID_BUY = "VTTC0802U"       # Mock cash buy
 TR_ID_SELL = "VTTC0801U"      # Mock cash sell
+
+EP_PRICE2 = "/uapi/domestic-stock/v1/quotations/inquire-daily-itemchartprice"
+TR_ID_PRICE2 = "FHKST03010100"
